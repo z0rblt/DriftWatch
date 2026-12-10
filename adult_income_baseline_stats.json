@@ -1,0 +1,737 @@
+{
+    "age": {
+        "mean": 38.53009828009828,
+        "std": 13.628680982678242,
+        "min": 17.0,
+        "max": 90.0,
+        "count": 26048
+    },
+    "fnlwgt": {
+        "mean": 190276.3766507985,
+        "std": 106143.77843650946,
+        "min": 12285.0,
+        "max": 1484705.0,
+        "count": 26048
+    },
+    "education.num": {
+        "mean": 10.08050522113022,
+        "std": 2.5774312824276677,
+        "min": 1.0,
+        "max": 16.0,
+        "count": 26048
+    },
+    "capital.gain": {
+        "mean": 1086.9006833538083,
+        "std": 7413.533053659356,
+        "min": 0.0,
+        "max": 99999.0,
+        "count": 26048
+    },
+    "capital.loss": {
+        "mean": 88.57505374692875,
+        "std": 406.50616477282097,
+        "min": 0.0,
+        "max": 4356.0,
+        "count": 26048
+    },
+    "hours.per.week": {
+        "mean": 40.42053132678133,
+        "std": 12.325438714597226,
+        "min": 1.0,
+        "max": 99.0,
+        "count": 26048
+    },
+    "workclass_Federal-gov": {
+        "mean": 0.028908169533169534,
+        "std": 0.16755167868510393,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Local-gov": {
+        "mean": 0.06472665847665848,
+        "std": 0.24604764235500415,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Never-worked": {
+        "mean": 0.00015356265356265356,
+        "std": 0.012391326271518267,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Private": {
+        "mean": 0.7536855036855037,
+        "std": 0.4308721300767949,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Self-emp-inc": {
+        "mean": 0.03416769041769042,
+        "std": 0.18166322219893283,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Self-emp-not-inc": {
+        "mean": 0.07793304668304668,
+        "std": 0.26807134452796716,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_State-gov": {
+        "mean": 0.03992628992628992,
+        "std": 0.19578981830876405,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "workclass_Without-pay": {
+        "mean": 0.0004990786240786241,
+        "std": 0.02233492099242737,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_10th": {
+        "mean": 0.028447481572481573,
+        "std": 0.16625066452526552,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_11th": {
+        "mean": 0.03647113022113022,
+        "std": 0.18746289237904248,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_12th": {
+        "mean": 0.012707309582309582,
+        "std": 0.1120103366965081,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_1st-4th": {
+        "mean": 0.005067567567567568,
+        "std": 0.07100761153106157,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_5th-6th": {
+        "mean": 0.010211916461916461,
+        "std": 0.1005386556391805,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_7th-8th": {
+        "mean": 0.02027027027027027,
+        "std": 0.14092604038193282,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_9th": {
+        "mean": 0.016124078624078626,
+        "std": 0.12595515777064695,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Assoc-acdm": {
+        "mean": 0.032939189189189186,
+        "std": 0.1784808728002232,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Assoc-voc": {
+        "mean": 0.04253685503685504,
+        "std": 0.20181435681112173,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Bachelors": {
+        "mean": 0.1635826167076167,
+        "std": 0.3699034970898781,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Doctorate": {
+        "mean": 0.012745700245700245,
+        "std": 0.11217722794180478,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_HS-grad": {
+        "mean": 0.3217905405405405,
+        "std": 0.4671720960336985,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Masters": {
+        "mean": 0.0539004914004914,
+        "std": 0.22582556596428113,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Preschool": {
+        "mean": 0.001574017199017199,
+        "std": 0.039643410595471246,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Prof-school": {
+        "mean": 0.017621314496314495,
+        "std": 0.13157305336006866,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "education_Some-college": {
+        "mean": 0.2240095208845209,
+        "std": 0.4169363609883984,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Divorced": {
+        "mean": 0.13678593366093367,
+        "std": 0.34362781491878674,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Married-AF-spouse": {
+        "mean": 0.0007294226044226044,
+        "std": 0.026998491268082278,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Married-civ-spouse": {
+        "mean": 0.4597281941031941,
+        "std": 0.49838510954788745,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Married-spouse-absent": {
+        "mean": 0.012860872235872236,
+        "std": 0.1126763400516707,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Never-married": {
+        "mean": 0.32824017199017197,
+        "std": 0.4695817574108678,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Separated": {
+        "mean": 0.03125,
+        "std": 0.17399597628097252,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "marital.status_Widowed": {
+        "mean": 0.030405405405405407,
+        "std": 0.1717033737669147,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Adm-clerical": {
+        "mean": 0.11601658476658476,
+        "std": 0.3202509550305867,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Armed-Forces": {
+        "mean": 0.00023034398034398035,
+        "std": 0.015175630575214776,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Craft-repair": {
+        "mean": 0.1266891891891892,
+        "std": 0.33263085575594453,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Exec-managerial": {
+        "mean": 0.12365632678132678,
+        "std": 0.3291953827275107,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Farming-fishing": {
+        "mean": 0.030098280098280097,
+        "std": 0.17086103824752422,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Handlers-cleaners": {
+        "mean": 0.04199938574938575,
+        "std": 0.20059158025823157,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Machine-op-inspct": {
+        "mean": 0.06269195331695332,
+        "std": 0.24241272304161113,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Other-service": {
+        "mean": 0.1011977886977887,
+        "std": 0.3015962338728319,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Priv-house-serv": {
+        "mean": 0.004453316953316954,
+        "std": 0.06658569765641892,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Prof-specialty": {
+        "mean": 0.18527334152334152,
+        "std": 0.3885266086474289,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Protective-serv": {
+        "mean": 0.020730958230958232,
+        "std": 0.14248496414600834,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Sales": {
+        "mean": 0.11060350122850122,
+        "std": 0.3136465261932986,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Tech-support": {
+        "mean": 0.027948402948402947,
+        "std": 0.164828191555187,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "occupation_Transport-moving": {
+        "mean": 0.048410626535626534,
+        "std": 0.21463645167140974,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Husband": {
+        "mean": 0.4052902334152334,
+        "std": 0.4909575478313965,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Not-in-family": {
+        "mean": 0.2544149262899263,
+        "std": 0.4355401865470792,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Other-relative": {
+        "mean": 0.030635749385749384,
+        "std": 0.17233206429539424,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Own-child": {
+        "mean": 0.15578931203931204,
+        "std": 0.36266244855129715,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Unmarried": {
+        "mean": 0.10572788697788697,
+        "std": 0.3074949281703637,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "relationship_Wife": {
+        "mean": 0.04814189189189189,
+        "std": 0.21407010400301996,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "race_Amer-Indian-Eskimo": {
+        "mean": 0.009367321867321867,
+        "std": 0.09633240062968924,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "race_Asian-Pac-Islander": {
+        "mean": 0.03236332923832924,
+        "std": 0.17696651221337972,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "race_Black": {
+        "mean": 0.09770423832923833,
+        "std": 0.29692003085072155,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "race_Other": {
+        "mean": 0.00871468058968059,
+        "std": 0.09294657923451488,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "race_White": {
+        "mean": 0.8518504299754299,
+        "std": 0.3552550070903691,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "sex_Female": {
+        "mean": 0.3308507371007371,
+        "std": 0.47052845444176256,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "sex_Male": {
+        "mean": 0.6691492628992629,
+        "std": 0.47052845444176256,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Cambodia": {
+        "mean": 0.0006526412776412776,
+        "std": 0.025538997179700648,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Canada": {
+        "mean": 0.0036087223587223586,
+        "std": 0.0599653027028812,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_China": {
+        "mean": 0.00249539312039312,
+        "std": 0.049892501420311174,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Columbia": {
+        "mean": 0.0018427518427518428,
+        "std": 0.042888538389762317,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Cuba": {
+        "mean": 0.003032862407862408,
+        "std": 0.05498891014019721,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Dominican-Republic": {
+        "mean": 0.0023418304668304667,
+        "std": 0.048336694076269636,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Ecuador": {
+        "mean": 0.000882985257985258,
+        "std": 0.02970251613546841,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_El-Salvador": {
+        "mean": 0.003148034398034398,
+        "std": 0.056020038885753055,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_England": {
+        "mean": 0.0026873464373464375,
+        "std": 0.0517709136695883,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_France": {
+        "mean": 0.0008062039312039312,
+        "std": 0.02838282743779619,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Germany": {
+        "mean": 0.0041845823095823095,
+        "std": 0.06455409795869553,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Greece": {
+        "mean": 0.0009213759213759214,
+        "std": 0.030340770075690648,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Guatemala": {
+        "mean": 0.0020347051597051596,
+        "std": 0.04506265740448132,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Haiti": {
+        "mean": 0.001382063882063882,
+        "std": 0.037151134148814866,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Holand-Netherlands": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "count": 26048
+    },
+    "native.country_Honduras": {
+        "mean": 0.0004222972972972973,
+        "std": 0.020545928266669913,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Hong": {
+        "mean": 0.0005374692874692875,
+        "std": 0.023177597755991187,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Hungary": {
+        "mean": 0.0003839066339066339,
+        "std": 0.01959015015105483,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_India": {
+        "mean": 0.0029944717444717445,
+        "std": 0.05464082268191677,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Iran": {
+        "mean": 0.0014588452088452088,
+        "std": 0.038167694533205815,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Ireland": {
+        "mean": 0.0008445945945945946,
+        "std": 0.029050191960989836,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Italy": {
+        "mean": 0.002226658476658477,
+        "std": 0.047135822518719374,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Jamaica": {
+        "mean": 0.002572174447174447,
+        "std": 0.05065231350152485,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Japan": {
+        "mean": 0.0019963144963144963,
+        "std": 0.04463637210306663,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Laos": {
+        "mean": 0.0004606879606879607,
+        "std": 0.021459110091944136,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Mexico": {
+        "mean": 0.019156941031941033,
+        "std": 0.13707907947123546,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Nicaragua": {
+        "mean": 0.0011517199017199017,
+        "std": 0.033918101495379785,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Outlying-US(Guam-USVI-etc)": {
+        "mean": 0.0003839066339066339,
+        "std": 0.019590150151054826,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Peru": {
+        "mean": 0.0007678132678132678,
+        "std": 0.027699335478632615,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Philippines": {
+        "mean": 0.006449631449631449,
+        "std": 0.08005173153595802,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Poland": {
+        "mean": 0.001957923832923833,
+        "std": 0.044205942913752634,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Portugal": {
+        "mean": 0.0012285012285012285,
+        "std": 0.03502911817443633,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Puerto-Rico": {
+        "mean": 0.003455159705159705,
+        "std": 0.05868009687455392,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Scotland": {
+        "mean": 0.0003455159705159705,
+        "std": 0.018585205130516105,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_South": {
+        "mean": 0.002457002457002457,
+        "std": 0.04950817804904956,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Taiwan": {
+        "mean": 0.0016507985257985258,
+        "std": 0.04059724945221784,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Thailand": {
+        "mean": 0.0006142506142506142,
+        "std": 0.024776942473637053,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Trinadad&Tobago": {
+        "mean": 0.0006142506142506142,
+        "std": 0.024776942473637053,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_United-States": {
+        "mean": 0.9133906633906634,
+        "std": 0.2812671266834155,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Vietnam": {
+        "mean": 0.0019963144963144963,
+        "std": 0.04463637210306663,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    },
+    "native.country_Yugoslavia": {
+        "mean": 0.0004606879606879607,
+        "std": 0.02145911009194414,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 26048
+    }
+}

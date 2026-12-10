@@ -1,0 +1,60 @@
+{
+    "model_path": "models/adult_income_model.pkl",
+    "model_classes": [
+        "<=50K",
+        ">50K"
+    ],
+    "baseline_sample_size": 32561,
+    "production_sample_size": 32561,
+    "class_probability_drift": {
+        "<=50K": {
+            "ks_test": {
+                "ks_statistic": 0.10570928411289582,
+                "p_value": 7.310790964299478e-159,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 32561,
+                "production_sample_size": 32561
+            },
+            "psi": 0.15487152990543507,
+            "severity": "moderate",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        },
+        ">50K": {
+            "ks_test": {
+                "ks_statistic": 0.10570928411289582,
+                "p_value": 7.310790964299478e-159,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 32561,
+                "production_sample_size": 32561
+            },
+            "psi": 0.15677780941811703,
+            "severity": "moderate",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        }
+    },
+    "predicted_class_distribution": {
+        "tvd": 0.01194680753048126,
+        "baseline_distribution": {
+            "<=50K": 0.7670526089493566,
+            ">50K": 0.2329473910506434
+        },
+        "production_distribution": {
+            "<=50K": 0.7789994164798378,
+            ">50K": 0.22100058352016216
+        },
+        "severity": "low",
+        "drift_detected": false
+    },
+    "summary": {
+        "number_of_classes": 2,
+        "classes_with_statistical_drift": 2,
+        "classes_with_probability_drift": 2,
+        "predicted_class_drift_detected": false,
+        "prediction_drift_detected": true,
+        "overall_severity": "moderate"
+    }
+}

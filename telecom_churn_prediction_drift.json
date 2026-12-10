@@ -1,0 +1,60 @@
+{
+    "model_path": "models/telecom_churn_model.pkl",
+    "model_classes": [
+        "No",
+        "Yes"
+    ],
+    "baseline_sample_size": 7043,
+    "production_sample_size": 7043,
+    "class_probability_drift": {
+        "No": {
+            "ks_test": {
+                "ks_statistic": 0.15561550475649583,
+                "p_value": 8.581195290225196e-75,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 7043,
+                "production_sample_size": 7043
+            },
+            "psi": 0.6252651845057438,
+            "severity": "high",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        },
+        "Yes": {
+            "ks_test": {
+                "ks_statistic": 0.15561550475649588,
+                "p_value": 8.581195290225196e-75,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 7043,
+                "production_sample_size": 7043
+            },
+            "psi": 0.6382828200564735,
+            "severity": "high",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        }
+    },
+    "predicted_class_distribution": {
+        "tvd": 0.07482606843674573,
+        "baseline_distribution": {
+            "No": 0.7458469402243362,
+            "Yes": 0.25415305977566377
+        },
+        "production_distribution": {
+            "No": 0.820673008661082,
+            "Yes": 0.17932699133891808
+        },
+        "severity": "low",
+        "drift_detected": false
+    },
+    "summary": {
+        "number_of_classes": 2,
+        "classes_with_statistical_drift": 2,
+        "classes_with_probability_drift": 2,
+        "predicted_class_drift_detected": false,
+        "prediction_drift_detected": true,
+        "overall_severity": "high"
+    }
+}

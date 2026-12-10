@@ -1,0 +1,61 @@
+{
+    "model_path": "models/bank_marketing_model.pkl",
+    "model_type": "RandomForestClassifier",
+    "model_classes": [
+        "no",
+        "yes"
+    ],
+    "baseline_sample_size": 11162,
+    "production_sample_size": 11162,
+    "class_probability_drift": {
+        "no": {
+            "ks_test": {
+                "ks_statistic": 0.09532341874216088,
+                "p_value": 1.373419558363924e-44,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.1732089342547389,
+            "severity": "moderate",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        },
+        "yes": {
+            "ks_test": {
+                "ks_statistic": 0.09532341874216091,
+                "p_value": 1.3734195583638425e-44,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.17623123329107526,
+            "severity": "moderate",
+            "statistical_drift_detected": true,
+            "drift_detected": true
+        }
+    },
+    "predicted_class_distribution": {
+        "tvd": 0.01926178104282386,
+        "baseline_distribution": {
+            "no": 0.5185450636086723,
+            "yes": 0.4814549363913277
+        },
+        "production_distribution": {
+            "no": 0.4992832825658484,
+            "yes": 0.5007167174341516
+        },
+        "severity": "low",
+        "drift_detected": false
+    },
+    "summary": {
+        "number_of_classes": 2,
+        "classes_with_statistical_drift": 2,
+        "classes_with_probability_drift": 2,
+        "predicted_class_drift_detected": false,
+        "prediction_drift_detected": true,
+        "overall_severity": "moderate"
+    }
+}

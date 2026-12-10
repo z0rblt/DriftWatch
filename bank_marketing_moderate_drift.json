@@ -1,0 +1,339 @@
+{
+    "total_features": 16,
+    "features_with_drift": 0,
+    "features_with_statistical_drift": 4,
+    "features_with_missing_drift": 0,
+    "severity_counts": {
+        "high": 0,
+        "moderate": 0,
+        "low": 16
+    },
+    "missing_features": [],
+    "feature_results": {
+        "age": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.024010034044078088,
+                "p_value": 0.003157042740238836,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.004052339088020522,
+            "baseline_mean": 41.231947679627304,
+            "production_mean": 41.705608313922234,
+            "adjusted_p_value": 0.012628170960955344,
+            "statistical_drift_detected": true,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "job": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "marital": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "education": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "default": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "balance": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.008511019530550112,
+                "p_value": 0.8102818212184756,
+                "drift_detected": false,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.0015500050495963198,
+            "baseline_mean": 1528.5385235620856,
+            "production_mean": 1566.9868303171475,
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "housing": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "loan": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "contact": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "day": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.019620139759899624,
+                "p_value": 0.026864655913056645,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.028799080286513477,
+            "baseline_mean": 15.658036194230425,
+            "production_mean": 15.665740906647555,
+            "adjusted_p_value": 0.08596689892178126,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "month": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "duration": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.036283820103924,
+                "p_value": 8.071829422919113e-07,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.0065982131491615055,
+            "baseline_mean": 371.99381831213043,
+            "production_mean": 399.8138326464791,
+            "adjusted_p_value": 4.304975692223527e-06,
+            "statistical_drift_detected": true,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "campaign": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.0,
+                "p_value": 1.0,
+                "drift_detected": false,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.0,
+            "baseline_mean": 2.508421429851281,
+            "production_mean": 2.508421429851281,
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "pdays": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.0384339724063788,
+                "p_value": 1.340006943104038e-07,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.013914658024941306,
+            "baseline_mean": 51.33040673714388,
+            "production_mean": 55.14388102490593,
+            "adjusted_p_value": 1.0720055544832305e-06,
+            "statistical_drift_detected": true,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "previous": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "ks_test": {
+                "ks_statistic": 0.07749507256764021,
+                "p_value": 1.344533049597463e-29,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "psi": 0.037039566220412795,
+            "baseline_mean": 0.8325568894463358,
+            "production_mean": 0.9434689123812937,
+            "adjusted_p_value": 2.1512528793559406e-28,
+            "statistical_drift_detected": true,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "poutcome": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "missing_drift_detected": false,
+            "categorical_test": {
+                "test": "permutation_test",
+                "tvd": 0.0,
+                "p_value": 1.0,
+                "permutations": 1000,
+                "baseline_sample_size": 11162,
+                "production_sample_size": 11162
+            },
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        }
+    }
+}

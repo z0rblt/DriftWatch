@@ -1,0 +1,60 @@
+{
+    "model_path": "models/creditcard_model.pkl",
+    "model_classes": [
+        "0",
+        "1"
+    ],
+    "baseline_sample_size": 284807,
+    "production_sample_size": 284807,
+    "class_probability_drift": {
+        "0": {
+            "ks_test": {
+                "ks_statistic": 0.04672989076813422,
+                "p_value": 1.1370842323544144e-270,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 284807,
+                "production_sample_size": 284807
+            },
+            "psi": 0.05583967825753508,
+            "severity": "low",
+            "statistical_drift_detected": true,
+            "drift_detected": false
+        },
+        "1": {
+            "ks_test": {
+                "ks_statistic": 0.046729890768134275,
+                "p_value": 1.1370842323527325e-270,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 284807,
+                "production_sample_size": 284807
+            },
+            "psi": 0.0002482862251465038,
+            "severity": "low",
+            "statistical_drift_detected": true,
+            "drift_detected": false
+        }
+    },
+    "predicted_class_distribution": {
+        "tvd": 0.00021769127865535552,
+        "baseline_distribution": {
+            "0": 0.9983462485121504,
+            "1": 0.0016537514878496667
+        },
+        "production_distribution": {
+            "0": 0.9985639397908057,
+            "1": 0.0014360602091942965
+        },
+        "severity": "low",
+        "drift_detected": false
+    },
+    "summary": {
+        "number_of_classes": 2,
+        "classes_with_statistical_drift": 2,
+        "classes_with_probability_drift": 0,
+        "predicted_class_drift_detected": false,
+        "prediction_drift_detected": false,
+        "overall_severity": "none"
+    }
+}

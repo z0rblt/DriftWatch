@@ -1,0 +1,169 @@
+{
+    "dataset": "Bank Marketing Moderate Drift",
+    "model_path": "models/bank_marketing_model.pkl",
+    "evaluation_method": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "stratified": true,
+        "same_model": true,
+        "same_preprocessing": true
+    },
+    "sample_sizes": {
+        "baseline_test": 2233,
+        "production_test": 2233
+    },
+    "performance_metrics": {
+        "baseline": {
+            "accuracy": 0.8607254814151366,
+            "precision_macro": 0.8615509643863324,
+            "recall_macro": 0.8623420343482282,
+            "f1_macro": 0.8606968736867548,
+            "f1_weighted": 0.8608014706936505,
+            "classification_report": {
+                "no": {
+                    "precision": 0.8963302752293578,
+                    "recall": 0.8314893617021276,
+                    "f1-score": 0.8626931567328918,
+                    "support": 1175.0
+                },
+                "yes": {
+                    "precision": 0.8267716535433071,
+                    "recall": 0.8931947069943289,
+                    "f1-score": 0.8587005906406179,
+                    "support": 1058.0
+                },
+                "accuracy": 0.8607254814151366,
+                "macro avg": {
+                    "precision": 0.8615509643863324,
+                    "recall": 0.8623420343482282,
+                    "f1-score": 0.8606968736867548,
+                    "support": 2233.0
+                },
+                "weighted avg": {
+                    "precision": 0.8633732569831232,
+                    "recall": 0.8607254814151366,
+                    "f1-score": 0.8608014706936505,
+                    "support": 2233.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    977,
+                    198
+                ],
+                [
+                    113,
+                    945
+                ]
+            ],
+            "class_distribution": {
+                "no": 1175,
+                "yes": 1058
+            },
+            "roc_auc": 0.9232940514016812,
+            "pr_auc": 0.8935780871579535
+        },
+        "production": {
+            "accuracy": 0.8602776533811016,
+            "precision_macro": 0.8630641029975481,
+            "recall_macro": 0.8628106020995053,
+            "f1_macro": 0.8602762803234502,
+            "f1_weighted": 0.8602533306455604,
+            "classification_report": {
+                "no": {
+                    "precision": 0.9105613701236918,
+                    "recall": 0.814468085106383,
+                    "f1-score": 0.8598382749326146,
+                    "support": 1175.0
+                },
+                "yes": {
+                    "precision": 0.8155668358714044,
+                    "recall": 0.9111531190926276,
+                    "f1-score": 0.8607142857142858,
+                    "support": 1058.0
+                },
+                "accuracy": 0.8602776533811016,
+                "macro avg": {
+                    "precision": 0.8630641029975481,
+                    "recall": 0.8628106020995053,
+                    "f1-score": 0.8602762803234502,
+                    "support": 2233.0
+                },
+                "weighted avg": {
+                    "precision": 0.8655527641053666,
+                    "recall": 0.8602776533811016,
+                    "f1-score": 0.8602533306455604,
+                    "support": 2233.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    957,
+                    218
+                ],
+                [
+                    94,
+                    964
+                ]
+            ],
+            "class_distribution": {
+                "no": 1175,
+                "yes": 1058
+            },
+            "roc_auc": 0.918000241322447,
+            "pr_auc": 0.8827536149771026
+        }
+    },
+    "comparison": {
+        "comparisons": {
+            "precision_macro": {
+                "baseline": 0.8615509643863324,
+                "production": 0.8630641029975481,
+                "absolute_change": 0.0015131386112157141,
+                "relative_change_percent": 0.1756296114523528,
+                "severity": "none"
+            },
+            "recall_macro": {
+                "baseline": 0.8623420343482282,
+                "production": 0.8628106020995053,
+                "absolute_change": 0.0004685677512771269,
+                "relative_change_percent": 0.054336647480170426,
+                "severity": "none"
+            },
+            "f1_macro": {
+                "baseline": 0.8606968736867548,
+                "production": 0.8602762803234502,
+                "absolute_change": -0.00042059336330468877,
+                "relative_change_percent": -0.04886660753199866,
+                "severity": "none"
+            },
+            "f1_weighted": {
+                "baseline": 0.8608014706936505,
+                "production": 0.8602533306455604,
+                "absolute_change": -0.0005481400480901177,
+                "relative_change_percent": -0.06367787076948368,
+                "severity": "none"
+            },
+            "roc_auc": {
+                "baseline": 0.9232940514016812,
+                "production": 0.918000241322447,
+                "absolute_change": -0.00529381007923424,
+                "relative_change_percent": -0.573361224541363,
+                "severity": "none"
+            },
+            "pr_auc": {
+                "baseline": 0.8935780871579535,
+                "production": 0.8827536149771026,
+                "absolute_change": -0.01082447218085092,
+                "relative_change_percent": -1.211362760167767,
+                "severity": "none"
+            }
+        },
+        "performance_degradation_detected": false,
+        "overall_severity": "none",
+        "thresholds": {
+            "moderate_relative_decline": 0.05,
+            "high_relative_decline": 0.1
+        }
+    }
+}

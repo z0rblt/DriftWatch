@@ -1,0 +1,64 @@
+{
+    "total_features": 3,
+    "features_with_drift": 2,
+    "missing_features": [],
+    "feature_results": {
+        "age": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.02,
+            "production_missing_rate": 0.1,
+            "missing_rate_change": 0.08,
+            "ks_test": {
+                "ks_statistic": 0.6537414965986396,
+                "p_value": 6.054913629913105e-190,
+                "drift_detected": true,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 980,
+                "production_sample_size": 900
+            },
+            "psi": 4.185850257793279,
+            "baseline_mean": 35.18577981266255,
+            "production_mean": 49.993795273771056,
+            "adjusted_p_value": 1.8164740889739317e-189,
+            "statistical_drift_detected": true,
+            "severity": "high",
+            "drift_detected": true
+        },
+        "salary": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "ks_test": {
+                "ks_statistic": 0.057999999999999996,
+                "p_value": 0.06917625399020766,
+                "drift_detected": false,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 1000,
+                "production_sample_size": 1000
+            },
+            "psi": 0.07938979882593493,
+            "baseline_mean": 50708.36237249155,
+            "production_mean": 49346.75366582422,
+            "adjusted_p_value": 0.06917625399020766,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": false
+        },
+        "city": {
+            "feature_type": "categorical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.0,
+            "missing_rate_change": 0.0,
+            "categorical_test": {
+                "chi2_statistic": 239.51418292048956,
+                "p_value": 9.775883334013884e-53,
+                "tvd": 0.28800000000000003
+            },
+            "adjusted_p_value": 1.4663825001020826e-52,
+            "statistical_drift_detected": true,
+            "severity": "moderate",
+            "drift_detected": true
+        }
+    }
+}

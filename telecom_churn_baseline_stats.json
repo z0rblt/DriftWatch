@@ -1,0 +1,317 @@
+{
+    "SeniorCitizen": {
+        "mean": 0.16329428470003549,
+        "std": 0.3696667640383378,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "tenure": {
+        "mean": 32.48509052183174,
+        "std": 24.56874351182127,
+        "min": 0.0,
+        "max": 72.0,
+        "count": 5634
+    },
+    "MonthlyCharges": {
+        "mean": 64.92996095136671,
+        "std": 30.138105357938493,
+        "min": 18.4,
+        "max": 118.75,
+        "count": 5634
+    },
+    "TotalCharges": {
+        "mean": 2301.3190273340433,
+        "std": 2277.8092105394535,
+        "min": 18.85,
+        "max": 8684.8,
+        "count": 5634
+    },
+    "gender_Female": {
+        "mean": 0.4971600993965211,
+        "std": 0.5000363135384802,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "gender_Male": {
+        "mean": 0.5028399006034788,
+        "std": 0.5000363135384802,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Partner_No": {
+        "mean": 0.5156194533191338,
+        "std": 0.4998003308241989,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Partner_Yes": {
+        "mean": 0.48438054668086616,
+        "std": 0.4998003308241989,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Dependents_No": {
+        "mean": 0.7019879304224352,
+        "std": 0.4574254195072393,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Dependents_Yes": {
+        "mean": 0.29801206957756476,
+        "std": 0.4574254195072393,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PhoneService_No": {
+        "mean": 0.09921902733404331,
+        "std": 0.29898240450483343,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PhoneService_Yes": {
+        "mean": 0.9007809726659567,
+        "std": 0.29898240450483343,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "MultipleLines_No": {
+        "mean": 0.47657082002129925,
+        "std": 0.49949510248002316,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "MultipleLines_No phone service": {
+        "mean": 0.09921902733404331,
+        "std": 0.29898240450483343,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "MultipleLines_Yes": {
+        "mean": 0.42421015264465745,
+        "std": 0.49426638631305003,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "InternetService_DSL": {
+        "mean": 0.3438054668086617,
+        "std": 0.47501928180689734,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "InternetService_Fiber optic": {
+        "mean": 0.44071707490237844,
+        "std": 0.4965171620495382,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "InternetService_No": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineSecurity_No": {
+        "mean": 0.4964501242456514,
+        "std": 0.5000317764596182,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineSecurity_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineSecurity_Yes": {
+        "mean": 0.2880724174653887,
+        "std": 0.4529051863672949,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineBackup_No": {
+        "mean": 0.4334398296059638,
+        "std": 0.495593925062537,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineBackup_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "OnlineBackup_Yes": {
+        "mean": 0.3510827121050763,
+        "std": 0.47735111377862977,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "DeviceProtection_No": {
+        "mean": 0.4387646432374867,
+        "std": 0.4962801091396513,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "DeviceProtection_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "DeviceProtection_Yes": {
+        "mean": 0.3457578984735534,
+        "std": 0.47565694781334783,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "TechSupport_No": {
+        "mean": 0.49183528576499824,
+        "std": 0.4999777064345059,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "TechSupport_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "TechSupport_Yes": {
+        "mean": 0.2926872559460419,
+        "std": 0.45503645754274974,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingTV_No": {
+        "mean": 0.3951011714589989,
+        "std": 0.48891580425319403,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingTV_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingTV_Yes": {
+        "mean": 0.38942137025204115,
+        "std": 0.48766235988966267,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingMovies_No": {
+        "mean": 0.3935037273695421,
+        "std": 0.4885702731898392,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingMovies_No internet service": {
+        "mean": 0.2154774582889599,
+        "std": 0.41118965619724407,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "StreamingMovies_Yes": {
+        "mean": 0.39101881434149804,
+        "std": 0.4880218991467594,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Contract_Month-to-month": {
+        "mean": 0.5505857294994675,
+        "std": 0.49747865383654044,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Contract_One year": {
+        "mean": 0.20820021299254526,
+        "std": 0.4060568308250824,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "Contract_Two year": {
+        "mean": 0.24121405750798722,
+        "std": 0.4278578366637402,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaperlessBilling_No": {
+        "mean": 0.40876819311324103,
+        "std": 0.4916499376084579,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaperlessBilling_Yes": {
+        "mean": 0.5912318068867589,
+        "std": 0.4916499376084578,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaymentMethod_Bank transfer (automatic)": {
+        "mean": 0.2208022719204828,
+        "std": 0.41482426594787575,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaymentMethod_Credit card (automatic)": {
+        "mean": 0.21529996450124245,
+        "std": 0.41106676094805755,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaymentMethod_Electronic check": {
+        "mean": 0.33564075257365994,
+        "std": 0.47225588767966775,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    },
+    "PaymentMethod_Mailed check": {
+        "mean": 0.22825701100461485,
+        "std": 0.41974637584306357,
+        "min": 0.0,
+        "max": 1.0,
+        "count": 5634
+    }
+}

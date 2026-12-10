@@ -1,0 +1,167 @@
+{
+    "model_path": "models/adult_income_model.pkl",
+    "baseline_metrics_path": "reports/adult_income_baseline_metrics.json",
+    "production_sample_size": 32561,
+    "performance_metrics": {
+        "baseline": {
+            "dataset": "adult_income",
+            "baseline_accuracy": 0.8516812528788577,
+            "precision_macro": 0.8059716617582922,
+            "recall_macro": 0.7692709730504942,
+            "f1_macro": 0.7846866991917998,
+            "f1_weighted": 0.8469604695747325,
+            "classification_report": {
+                "<=50K": {
+                    "precision": 0.8825225918092674,
+                    "recall": 0.9282103134479271,
+                    "f1-score": 0.9047900650502662,
+                    "support": 4945.0
+                },
+                ">50K": {
+                    "precision": 0.729420731707317,
+                    "recall": 0.6103316326530612,
+                    "f1-score": 0.6645833333333333,
+                    "support": 1568.0
+                },
+                "accuracy": 0.8516812528788577,
+                "macro avg": {
+                    "precision": 0.8059716617582922,
+                    "recall": 0.7692709730504942,
+                    "f1-score": 0.7846866991917998,
+                    "support": 6513.0
+                },
+                "weighted avg": {
+                    "precision": 0.8456634306485338,
+                    "recall": 0.8516812528788577,
+                    "f1-score": 0.8469604695747325,
+                    "support": 6513.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    4590,
+                    355
+                ],
+                [
+                    611,
+                    957
+                ]
+            ],
+            "class_distribution": {
+                "<=50K": 24720,
+                ">50K": 7841
+            },
+            "roc_auc": 0.8991414487938755,
+            "pr_auc": 0.7545136974071379
+        },
+        "production": {
+            "accuracy": 0.9144682288627499,
+            "precision_macro": 0.8918467144558813,
+            "recall_macro": 0.8689965542916269,
+            "f1_macro": 0.8795923567562329,
+            "f1_weighted": 0.9131845643164874,
+            "classification_report": {
+                "<=50K": {
+                    "precision": 0.9323871476443919,
+                    "recall": 0.9567152103559871,
+                    "f1-score": 0.9443945293001896,
+                    "support": 24720.0
+                },
+                ">50K": {
+                    "precision": 0.8513062812673707,
+                    "recall": 0.7812778982272669,
+                    "f1-score": 0.8147901842122763,
+                    "support": 7841.0
+                },
+                "accuracy": 0.9144682288627499,
+                "macro avg": {
+                    "precision": 0.8918467144558813,
+                    "recall": 0.8689965542916269,
+                    "f1-score": 0.8795923567562329,
+                    "support": 32561.0
+                },
+                "weighted avg": {
+                    "precision": 0.9128621000948013,
+                    "recall": 0.9144682288627499,
+                    "f1-score": 0.9131845643164874,
+                    "support": 32561.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    23650,
+                    1070
+                ],
+                [
+                    1715,
+                    6126
+                ]
+            ],
+            "class_distribution": {
+                "<=50K": 24720,
+                ">50K": 7841
+            },
+            "roc_auc": 0.962283443718996,
+            "pr_auc": 0.8962473338497148
+        }
+    },
+    "comparison": {
+        "comparisons": {
+            "accuracy": {
+                "baseline": 0.8516812528788577,
+                "production": 0.9144682288627499,
+                "absolute_change": 0.06278697598389227,
+                "relative_change_percent": 7.372121409466205,
+                "severity": "none"
+            },
+            "precision_macro": {
+                "baseline": 0.8059716617582922,
+                "production": 0.8918467144558813,
+                "absolute_change": 0.0858750526975891,
+                "relative_change_percent": 10.65484765435124,
+                "severity": "none"
+            },
+            "recall_macro": {
+                "baseline": 0.7692709730504942,
+                "production": 0.8689965542916269,
+                "absolute_change": 0.09972558124113273,
+                "relative_change_percent": 12.96364801672906,
+                "severity": "none"
+            },
+            "f1_macro": {
+                "baseline": 0.7846866991917998,
+                "production": 0.8795923567562329,
+                "absolute_change": 0.09490565756443314,
+                "relative_change_percent": 12.09471979863845,
+                "severity": "none"
+            },
+            "f1_weighted": {
+                "baseline": 0.8469604695747325,
+                "production": 0.9131845643164874,
+                "absolute_change": 0.06622409474175495,
+                "relative_change_percent": 7.819030181539256,
+                "severity": "none"
+            },
+            "roc_auc": {
+                "baseline": 0.8991414487938755,
+                "production": 0.962283443718996,
+                "absolute_change": 0.06314199492512051,
+                "relative_change_percent": 7.022476275542666,
+                "severity": "none"
+            },
+            "pr_auc": {
+                "baseline": 0.7545136974071379,
+                "production": 0.8962473338497148,
+                "absolute_change": 0.14173363644257686,
+                "relative_change_percent": 18.784766523078368,
+                "severity": "none"
+            }
+        },
+        "performance_degradation_detected": false,
+        "overall_severity": "none",
+        "thresholds": {
+            "moderate_relative_decline": 0.05,
+            "high_relative_decline": 0.1
+        }
+    }
+}

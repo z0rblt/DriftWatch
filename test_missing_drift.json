@@ -1,0 +1,29 @@
+{
+    "total_features": 1,
+    "features_with_drift": 1,
+    "missing_features": [],
+    "feature_results": {
+        "age": {
+            "feature_type": "numerical",
+            "baseline_missing_rate": 0.0,
+            "production_missing_rate": 0.1,
+            "missing_rate_change": 0.1,
+            "missing_drift_detected": true,
+            "ks_test": {
+                "ks_statistic": 0.0,
+                "p_value": 1.0,
+                "drift_detected": false,
+                "significance_threshold": 0.05,
+                "baseline_sample_size": 100,
+                "production_sample_size": 90
+            },
+            "psi": 5.853360436638919e-10,
+            "baseline_mean": 30.0,
+            "production_mean": 30.0,
+            "adjusted_p_value": 1.0,
+            "statistical_drift_detected": false,
+            "severity": "low",
+            "drift_detected": true
+        }
+    }
+}

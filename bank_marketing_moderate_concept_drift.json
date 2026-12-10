@@ -1,0 +1,11 @@
+{
+    "model_path": "models/bank_marketing_model.pkl",
+    "model_type": "RandomForestClassifier",
+    "baseline_accuracy": 0.8607254814151366,
+    "production_accuracy": 0.8602776533811016,
+    "absolute_accuracy_change": -0.0004478280340349805,
+    "relative_accuracy_change_percent": -0.05202913631634294,
+    "production_sample_size": 2233,
+    "concept_drift_detected": false,
+    "severity": "none"
+}

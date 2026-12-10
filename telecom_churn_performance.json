@@ -1,0 +1,167 @@
+{
+    "model_path": "models/telecom_churn_model.pkl",
+    "baseline_metrics_path": "reports/telecom_churn_baseline_metrics.json",
+    "production_sample_size": 7043,
+    "performance_metrics": {
+        "baseline": {
+            "dataset": "telecom_churn",
+            "baseline_accuracy": 0.7856635911994322,
+            "precision_macro": 0.7258312532741672,
+            "recall_macro": 0.6893216047947506,
+            "f1_macro": 0.7024882258840375,
+            "f1_weighted": 0.7762854292041393,
+            "classification_report": {
+                "No": {
+                    "precision": 0.8275245755138516,
+                    "recall": 0.8946859903381642,
+                    "f1-score": 0.8597957288765088,
+                    "support": 1035.0
+                },
+                "Yes": {
+                    "precision": 0.6241379310344828,
+                    "recall": 0.4839572192513369,
+                    "f1-score": 0.5451807228915663,
+                    "support": 374.0
+                },
+                "accuracy": 0.7856635911994322,
+                "macro avg": {
+                    "precision": 0.7258312532741672,
+                    "recall": 0.6893216047947506,
+                    "f1-score": 0.7024882258840375,
+                    "support": 1409.0
+                },
+                "weighted avg": {
+                    "precision": 0.7735383405704279,
+                    "recall": 0.7856635911994322,
+                    "f1-score": 0.7762854292041393,
+                    "support": 1409.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    926,
+                    109
+                ],
+                [
+                    193,
+                    181
+                ]
+            ],
+            "class_distribution": {
+                "No": 5174,
+                "Yes": 1869
+            },
+            "roc_auc": 0.8237102482626781,
+            "pr_auc": 0.6143114592349809
+        },
+        "production": {
+            "accuracy": 0.865398267783615,
+            "precision_macro": 0.8650895051327783,
+            "recall_macro": 0.7756098991065961,
+            "f1_macro": 0.8053871396722063,
+            "f1_weighted": 0.8560996884853501,
+            "classification_report": {
+                "No": {
+                    "precision": 0.8655709342560554,
+                    "recall": 0.9669501352918438,
+                    "f1-score": 0.9134562716815775,
+                    "support": 5174.0
+                },
+                "Yes": {
+                    "precision": 0.8646080760095012,
+                    "recall": 0.5842696629213483,
+                    "f1-score": 0.6973180076628352,
+                    "support": 1869.0
+                },
+                "accuracy": 0.865398267783615,
+                "macro avg": {
+                    "precision": 0.8650895051327783,
+                    "recall": 0.7756098991065961,
+                    "f1-score": 0.8053871396722063,
+                    "support": 7043.0
+                },
+                "weighted avg": {
+                    "precision": 0.8653154206875746,
+                    "recall": 0.865398267783615,
+                    "f1-score": 0.8560996884853501,
+                    "support": 7043.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    5003,
+                    171
+                ],
+                [
+                    777,
+                    1092
+                ]
+            ],
+            "class_distribution": {
+                "No": 5174,
+                "Yes": 1869
+            },
+            "roc_auc": 0.9336405553304656,
+            "pr_auc": 0.8315349478536542
+        }
+    },
+    "comparison": {
+        "comparisons": {
+            "accuracy": {
+                "baseline": 0.7856635911994322,
+                "production": 0.865398267783615,
+                "absolute_change": 0.07973467658418276,
+                "relative_change_percent": 10.148704544454699,
+                "severity": "none"
+            },
+            "precision_macro": {
+                "baseline": 0.7258312532741672,
+                "production": 0.8650895051327783,
+                "absolute_change": 0.13925825185861107,
+                "relative_change_percent": 19.186036868821528,
+                "severity": "none"
+            },
+            "recall_macro": {
+                "baseline": 0.6893216047947506,
+                "production": 0.7756098991065961,
+                "absolute_change": 0.08628829431184548,
+                "relative_change_percent": 12.517857225371356,
+                "severity": "none"
+            },
+            "f1_macro": {
+                "baseline": 0.7024882258840375,
+                "production": 0.8053871396722063,
+                "absolute_change": 0.10289891378816884,
+                "relative_change_percent": 14.647777713096472,
+                "severity": "none"
+            },
+            "f1_weighted": {
+                "baseline": 0.7762854292041393,
+                "production": 0.8560996884853501,
+                "absolute_change": 0.07981425928121078,
+                "relative_change_percent": 10.28156091542742,
+                "severity": "none"
+            },
+            "roc_auc": {
+                "baseline": 0.8237102482626781,
+                "production": 0.9336405553304656,
+                "absolute_change": 0.1099303070677875,
+                "relative_change_percent": 13.345749588480432,
+                "severity": "none"
+            },
+            "pr_auc": {
+                "baseline": 0.6143114592349809,
+                "production": 0.8315349478536542,
+                "absolute_change": 0.21722348861867335,
+                "relative_change_percent": 35.360481292207666,
+                "severity": "none"
+            }
+        },
+        "performance_degradation_detected": false,
+        "overall_severity": "none",
+        "thresholds": {
+            "moderate_relative_decline": 0.05,
+            "high_relative_decline": 0.1
+        }
+    }
+}
